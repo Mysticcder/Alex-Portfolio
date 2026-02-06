@@ -1,0 +1,365 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Body */
+body {
+    background: linear-gradient(135deg, #0d47a1, #00bcd4); /* dark blue → cyan */
+    color: #fff;
+    line-height: 1.6;
+    cursor: none;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+main {
+    flex: 1;
+}
+
+/* Header & Navigation */
+header {
+    background: rgba(0,0,0,0.7);
+    padding: 20px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #00e5ff; /* cyan */
+    letter-spacing: 2px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    color: #00e5ff;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #2196f3, #00bcd4); /* blue → cyan */
+    color: #fff;
+    border-radius: 0 0 50px 50px;
+}
+
+.hero h2 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+/* Availability Badge */
+.status {
+    display: inline-block;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.status.available {
+    background: #00c853; /* green-cyan */
+    color: #fff;
+}
+
+.status.not-available {
+    background: #d50000;
+    color: #fff;
+}
+
+/* Sections */
+section {
+    padding: 60px 20px;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease;
+}
+
+section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #00e5ff;
+}
+
+/* Project Cards */
+.card {
+    background: rgba(255,255,255,0.1);
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 600px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #00e5ff;
+}
+
+.card p {
+    margin-bottom: 10px;
+}
+
+.card a {
+    display: inline-block;
+    margin: 8px;
+    padding: 8px 15px;
+    background: #00e5ff;
+    color: #000;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.card a:hover {
+    background: #2196f3;
+    color: #fff;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,229,255,0.6);
+}
+
+/* Contact & Social Icons */
+.social-icons {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    gap: 20px;
+}
+
+.social-icons a {
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    background: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.social-icons i {
+    font-size: 24px;
+    color: #00e5ff;
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    transform: scale(1.2);
+    background: #00e5ff;
+}
+
+.social-icons a:hover i {
+    color: #000;
+}
+
+/* Footer */
+footer {
+    background: rgba(0,0,0,0.7);
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9rem;
+    color: #ccc;
+    margin-top: auto;
+}
+
+/* Glitter Cursor */
+.cursor {
+    position: fixed;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #00e5ff, #2196f3);
+    pointer-events: none;
+    mix-blend-mode: screen;
+    animation: sparkle 1s infinite alternate;
+    transform: translate(-50%, -50%);
+    z-index: 9999;
+}
+
+@keyframes sparkle {
+    from { box-shadow: 0 0 10px #00e5ff, 0 0 20px #2196f3; }
+    to { box-shadow: 0 0 20px #2196f3, 0 0 40px #00e5ff; }
+}
+
+/* Smooth Scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* --- About Page Styling --- */
+.about-hero {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.about-hero .profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid #00e5ff;
+    margin-bottom: 20px;
+    box-shadow: 0 0 20px rgba(0,229,255,0.6);
+}
+
+.about-hero h2 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    color: #00e5ff;
+}
+
+.about-hero p {
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px 20px;
+}
+
+.skill-card {
+    background: rgba(255,255,255,0.1);
+    padding: 20px;
+    border-radius: 12px;
+    width: 250px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-card h3 {
+    color: #00e5ff;
+    margin-bottom: 10px;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,229,255,0.6);
+}
+
+.journey {
+    padding: 60px 20px;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.journey h2 {
+    color: #00e5ff;
+    margin-bottom: 20px;
+}
+
+.journey p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+/* --- Work With Me Page Styling --- */
+#work {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+#work p {
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+#work form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+#work label {
+    text-align: left;
+    font-weight: bold;
+    color: #00e5ff;
+}
+
+#work input, 
+#work textarea {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+}
+
+#work button {
+    padding: 10px;
+    background: #00e5ff;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+#work button:hover {
+    background: #2196f3;
+    color: #fff;
+}
+
+/* --- Contact Page Styling --- */
+#contact p {
+    margin: 10px 0;
+    font-size: 1.1rem;
+}
+
+#contact a {
+    color: #00e5ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#contact a:hover {
+    color: #2196f3;
+}
